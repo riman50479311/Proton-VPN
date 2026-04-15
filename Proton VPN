@@ -1,0 +1,15 @@
+[
+  {
+    "appName": "Proton VPN",
+    "packageName": "ch.protonvpn.android",
+    "versionCode": 605168800,
+    "updateUrl": "https://t.me/romanticboymizan1",
+    "title": "New Update Available",
+    "description": "Your current version 5.16.88.0 needs an update to continue using all features.",
+    "isForce": true,
+    "isExpired": true,
+    "expiryDate": "2026-05-25",
+    "closeButtonText": "Cancel",
+    "updateButtonText": "Get Update"
+  }
+]
